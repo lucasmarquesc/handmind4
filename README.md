@@ -1,69 +1,48 @@
-# React + TypeScript + Vite
+# 📌 Tarefa 4 - FrontEnd
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 💡 Atividade
+Formulário **React** com **comunicação entre componentes**.
 
-Currently, two official plugins are available:
+## 🎯 Objetivo
+Desenvolver um formulário funcional em React que seja relevante para o **TCC**, utilizando:
+- `useState` para controlar os campos.
+- Função de **callback** para enviar os dados ao componente pai.
+- `useEffect` para simular ações ao carregar ou interagir com a interface (ex.: preencher dados automaticamente, atualizar o título da aba ou exibir uma mensagem).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+O foco é criar uma funcionalidade real ou simulada do sistema, priorizando a coleta, envio e reação a dados.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## ✅ Requisitos da Atividade
+1. Escolher um formulário que faça sentido no contexto do TCC:
+   - Cadastro de usuário, produto, cliente ou item do sistema.
+   - Login ou acesso (campos simulados).
+   - Filtro ou busca personalizada.
+   - Envio de mensagem ou feedback.
+   - Qualquer outro formulário simples que faça sentido para o projeto.
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+2. Implementar:
+   - `useState` para controlar os valores dos campos (formulário controlado).
+   - `onSubmit` para capturar o envio do formulário.
+   - Callback via `props` para enviar dados ao componente pai.
+   - Interface TypeScript para tipar os dados e as props.
+   - `useEffect` para ação reativa ou simulação (carregar dados, atualizar título, etc.).
+   - Estilização com **Bootstrap** (`form-control`, `form-group`, `card`, `row`, etc.).
+   - Organização do código em pastas (ex.: `components/FormX.tsx`, `App.tsx`, etc.).
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 📤 Entrega
+- **Vídeo ou áudio (2 a 5 min)** no SIGAA explicando:
+  - Objetivo do formulário dentro do TCC.
+  - Como foi implementado o controle de estado e envio de dados.
+  - Uso de props, `useEffect` e Bootstrap.
+  - Próximos passos ou melhorias futuras.
+- **Enviar o link do repositório no GitHub** com o código-fonte.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🧠 Dicas
+- **Simplifique:** 2 ou 3 campos já são suficientes.
+- **Seja criativo:** simule API com `useEffect`, pré-carregue dados fictícios ou crie interações divertidas.
+- **Mantenha clareza:** o mais importante é aplicar os conceitos vistos em aula com boa organização.
